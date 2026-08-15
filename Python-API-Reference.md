@@ -4,23 +4,6 @@ All motor commands are exposed as Python methods.
 # Plotter API
 sf-motion provides plotter channels that can be used to monitor motor variables.
 
-## plotter_add_line('channel_name')
-Add a variable to the plotter.
-The `channel_name` parameter can be specified using a plotter channel name if supported by the Python API.
-
-Example:
-``` python
-motor.plotter_add_line('iq')
-```
-
-## plotter_remove_line('channel_name')
-Remove a variable from the plotter.
-
-Example:
-``` python
-motor.plotter_remove_line("iq")
-```
-
 The available channel names are:
 | Channel | Description |
 |---|---|
@@ -47,5 +30,22 @@ The available channel names are:
 | `m_angle_rad` | Mechanical angle |
 | `m_angle_rad_comp` | Compensated mechanical angle |
 | `v_bus` | DC bus voltage |
+
+## plotter_add_line('channel_name')
+Add a variable to the plotter.
+The `channel_name` parameter can be specified using a plotter channel name if supported by the Python API.
+
+Example:
+``` python
+motor.plotter_add_line('iq')
+```
+
+## plotter_remove_line('channel_name')
+Remove a variable from the plotter.
+
+Example:
+``` python
+motor.plotter_remove_line("iq")
+```
 
 
