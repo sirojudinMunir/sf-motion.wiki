@@ -1,5 +1,3 @@
-# SF-Motion Communication Protocol and Register Map
-
 This page describes the USB serial and CAN frame layouts and the register addresses.
 
 ## USB Serial Data
